@@ -28,6 +28,7 @@ class MainWindow(QMainWindow, Ui_MainWindow):
         self.lbl_bienvenid.setText(mensaje) 
         self.label_usuario.setText(user)
         self.btnSettings.setText(self.service.get_texto("boton_configuracion"))
+        self.btnNotas.setText(self.service.get_texto("boton_notas"))
 
     def abrir_ajustes(self):
         dialogo = SettingsController(self.service)

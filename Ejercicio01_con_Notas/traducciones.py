@@ -14,7 +14,8 @@ TRADUCCION = {
         "notas_titulo": "Notas Rápidas",
         "notas_label": "Escribe tus notas:",
         "boton_aceptar":"Aceptar",
-        "boton_cancelar":"Cancelar"
+        "boton_cancelar":"Cancelar",
+        "boton_notas": "Notas"
     },
     "Inglés": {
         "title": "Practice Application - Session: {user}",
@@ -31,6 +32,7 @@ TRADUCCION = {
         "notas_titulo": "Quick Notes",
         "notas_label": "Write your notes:",
         "boton_aceptar":"Accept",
-        "boton_cancelar":"Cancel"
+        "boton_cancelar":"Cancel",
+        "boton_notas": "Notes"
     }
 }

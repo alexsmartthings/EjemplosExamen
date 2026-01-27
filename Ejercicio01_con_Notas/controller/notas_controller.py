@@ -12,7 +12,6 @@ class NotasController(QDialog, Ui_NotasDialog):
         nota_guardada = self.service.app_state.get("nota", "")
         self.teNotes.setPlainText(nota_guardada)
 
-
         self.buttonBox.accepted.connect(self.guardar)
         self.buttonBox.rejected.connect(self.reject)
 

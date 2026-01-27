@@ -15,7 +15,6 @@ class SummaryWindowC(QWidget, Ui_SummaryWindow):
         self.lblValInventario.setText(datos["inventario"])
         self.lblValMantenimiento.setText(datos["mantenimiento"])
 
-
         self.btnCerrarTodo.clicked.connect(QApplication.instance().quit)
         self.btnVolver.clicked.connect(self.close)
 
